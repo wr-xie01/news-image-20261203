@@ -107,8 +107,8 @@ def pictogram(draw, kind, x, y, s, color=NAVY):
         draw.arc([cx - r, cy - r * 0.55, cx + r, cy + r * 0.55],
                  start=200, end=340, fill=color, width=2)
     elif kind == "ballot":
-        # ballot box with a paper slip
-        draw.rectangle([x + s * 0.30, y + s * 0.10, x + s * 0.58, y + s * 0.38],
+        # ballot box with a paper slip tucked into its slot (no floating gap)
+        draw.rectangle([x + s * 0.30, y + s * 0.10, x + s * 0.58, y + s * 0.44],
                        outline=color, width=2)
         draw.line([x + s * 0.38, y + s * 0.18, x + s * 0.50, y + s * 0.18],
                   fill=color, width=2)
